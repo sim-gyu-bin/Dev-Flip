@@ -1,0 +1,43 @@
+<resources>
+    <string name="ui_tagline" translatable="false">Flip. Debug. Repeat.</string>
+    <string name="ui_mode">Developer mode</string>
+    <string name="ui_mode_on">Developer mode ON</string>
+    <string name="ui_mode_off">Developer mode OFF</string>
+    <string name="ui_applying">Switching modes…</string>
+    <string name="ui_on">ON</string>
+    <string name="ui_off">OFF</string>
+    <string name="ui_enabled">ON</string>
+    <string name="ui_disabled">OFF</string>
+    <string name="ui_unknown">Unknown</string>
+    <string name="ui_hidden_values">Android can hide settings from apps. Check the values in Settings, then choose ON or OFF.</string>
+    <string name="ui_mixed_values">Settings differ. Choose the mode to apply.</string>
+    <string name="ui_developer">Developer options</string>
+    <string name="ui_usb">USB debugging</string>
+    <string name="ui_awake">Stay awake on USB power</string>
+    <string name="ui_permission">System settings access</string>
+    <string name="ui_granted">Granted</string>
+
+    <string name="ui_add_tile">Add quick tile</string>
+    <string name="ui_add_widget">Add widget</string>
+    <string name="ui_tile_added">DevFlip added to Quick Settings.</string>
+    <string name="ui_tile_exists">DevFlip is already in Quick Settings.</string>
+    <string name="ui_tile_manual">Open Quick Settings, tap Edit and add DevFlip.</string>
+    <string name="ui_widget_manual">Long-press the home screen and select Widgets → DevFlip.</string>
+
+    <string name="ui_preferences">Flip settings</string>
+    <string name="ui_next_flip">Changes apply on the next flip. Turning developer mode off also turns off USB debugging.</string>
+    <string name="ui_usb_on">ON: Enable USB debugging</string>
+    <string name="ui_awake_on">ON: Keep the screen awake on USB power</string>
+    <string name="ui_awake_off">OFF: Allow the screen to sleep on USB power</string>
+    <string name="ui_haptics">Vibrate when switching modes</string>
+
+    <string name="ui_setup">One-time setup</string>
+    <string name="ui_why">DevFlip needs permission to change developer options, USB debugging and the USB stay-awake setting. Only grant this access from a trusted computer.</string>
+    <string name="ui_prepare">1. In Settings, tap Build number seven times to unlock Developer options. On Galaxy, look under About phone → Software information.</string>
+    <string name="ui_connect">2. Enable USB debugging in Developer options. Connect your phone by USB and approve the computer when prompted.</string>
+    <string name="ui_grant">3. Install Android SDK Platform-Tools on the computer, then run this command in a terminal.</string>
+    <string name="ui_copy">Copy ADB command</string>
+    <string name="ui_copied">ADB command copied.</string>
+    <string name="ui_check">Check permission again</string>
+    <string name="ui_missing">Permission not granted. Check the ADB command output.</string>
+</resources>

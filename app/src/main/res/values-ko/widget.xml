@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">개발자 옵션을 켜고 끕니다. 위젯을 키우면 USB 디버깅과 USB 연결 시 화면 유지 상태도 볼 수 있습니다.</string>
+    <string name="widget_setup_short">설정</string>
+    <string name="widget_setup">DevFlip 설정</string>
+    <string name="widget_enable">개발자 옵션 켜기</string>
+    <string name="widget_disable">개발자 옵션 끄기</string>
+    <string name="widget_turn_on">켜기</string>
+    <string name="widget_turn_off">끄기</string>
+    <string name="widget_developer">개발자 옵션</string>
+    <string name="widget_usb">USB 디버깅</string>
+    <string name="widget_awake">USB 화면 유지</string>
+    <string name="widget_on">켬</string>
+    <string name="widget_off">끔</string>
+    <string name="widget_unknown">\?</string>
+</resources>

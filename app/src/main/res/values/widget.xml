@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_on" translatable="false">ON</string>
+    <string name="widget_status_off" translatable="false">OFF</string>
+    <string name="widget_description">Toggle developer options. Resize to see USB debugging and stay-awake status.</string>
+    <string name="widget_setup_short">Set up</string>
+    <string name="widget_setup">Set up DevFlip</string>
+    <string name="widget_enable">Turn on developer options</string>
+    <string name="widget_disable">Turn off developer options</string>
+    <string name="widget_turn_on">On</string>
+    <string name="widget_turn_off">Off</string>
+    <string name="widget_developer">Developer</string>
+    <string name="widget_usb">USB debug</string>
+    <string name="widget_awake">USB awake</string>
+    <string name="widget_on">On</string>
+    <string name="widget_off">Off</string>
+    <string name="widget_unknown">\?</string>
+</resources>

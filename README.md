@@ -10,7 +10,7 @@
 git switch develop
 ./gradlew :app:assembleDebug
 adb install app/build/outputs/apk/debug/app-debug.apk
-adb shell pm grant app.devflip android.permission.WRITE_SECURE_SETTINGS
+adb shell "pm grant app.devflip android.permission.WRITE_SECURE_SETTINGS && am start -n app.devflip/.MainActivity"
 ```
 
 다른 시스템 설정도 바꿀 수 있는 강력한 권한입니다. 신뢰하는 빌드에만 부여하세요. 권한 해제는 USB 디버깅을 켜고 `adb shell pm revoke app.devflip android.permission.WRITE_SECURE_SETTINGS`를 실행하세요. 해제해도 변경한 설정은 복원되지 않습니다.

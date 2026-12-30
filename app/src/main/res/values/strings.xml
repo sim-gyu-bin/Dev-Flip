@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name" translatable="false">DevFlip</string>
+    <string name="outcome_applied">Selected settings applied</string>
+    <string name="outcome_partial">Some settings could not be changed. Check Developer options.</string>
+    <string name="outcome_unverified">Request sent. Android hides some settings. Check Developer options.</string>
+    <string name="outcome_locked">Unlock your phone to switch modes.</string>
+    <string name="outcome_denied">Grant system settings access in DevFlip first.</string>
+    <string name="tile_on">Developer mode on</string>
+    <string name="tile_off">Developer mode off</string>
+    <string name="tile_choose">Choose on or off</string>
+    <string name="tile_busy">Switching…</string>
+    <string name="tile_permission">Set up in DevFlip</string>
+    <string name="tile_enable">Turn on</string>
+    <string name="tile_disable">Turn off</string>
+    <string name="tile_prompt">The current mode is unknown or only some settings match. Choose a mode. Turning off disconnects USB debugging.</string>
+</resources>
